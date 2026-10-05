@@ -2,29 +2,35 @@
 
 Roll for your **name** (see [Names](/lists-and-tables/names/)).
 
-Roll for a **background** (see [Backgrounds](/lists-and-tables/backgrounds.md)) and gain the associated **skill** and **equipment**.
+Roll for a **background** (see [Backgrounds](/lists-and-tables/backgrounds.md)) and gain **equipment**, **proficiency** with said equipment, and **advancement** in a **skill**.
 
 You have four **attributes**:
 
-- **STR**: constitution, grit, **strength**
-- **DEX**: aim, **dexterity**, speed
-- **INT**: cunning, **intellect**, smarts
-- **WIL**: charisma, personality, **willpower**
+- **Strength (STR)**: *constitution*, grit, *strength*
+- **Dexterity (DEX)**: aim, *dexterity*, speed
+- **Intellect (INT)**: cunning, *intelligence*, smarts
+- **Willpower (WIL)**: *charisma*, magical potential, *wisdom*
 
-Roll d8 for each **attribute** in order to assign dice:
+Roll **3d6** for the score of each.
 
-- **1-2**: d4
-- **3-6**: d6
-- **7-8**: d8
+Your **health die** (HD) is based on the higher of your STR or DEX and your **effort die** (ED) INT or WIL:
 
-Roll DEX to determine your starting **hit protection** (HP), a representation of your ability to avoid critical harm.
+- **3–8:** d4
+- **9–12:** d6
+- **13–15:** d8
+- **16–17:** d10
+- **18:** d12
 
-If your WIL is d8, roll for one **spell** (see [Spells](/lists-and-tables/spells.md)).
+Roll **1d4** for your **Luck**.
 
-In addition to the equipment from your background, you start with a **pack** containing **one days' rations**, **three torches** (1 hour each), and **3d6 coin** (C).
+In addition to the equipment from your background, you start with a **pack** containing **one days' rations**, **three hours of light** (3 torches, a lamp with some oil, a headlight, etc), and **3d6C** (coin, credit, crypt, etc).
 
-Roll 2d20+10 for your **age**.
+Roll **2d20+10** for your **age** (plus years added from your background).
 
 Roll for your **drive** and your **traits** (see [Drives](/lists-and-tables/drives.md) and [Traits](/lists-and-tables/traits/)).
 
-*Instead of rolling, you may start with any name, any background or a custom background (including a name, a skill, and equipment worth 40 C), d6 in each attribute (optionally lowering one or more one step to raise others the same number of steps), 3 HP (or 2 if DEX is d4, 4 if d8, 5 if d10, or 6 if d12), a spell of your choice if your WIL is d8 or higher, additional equipment worth 20 C (see [Equipment](/lists-and-tables/equipment.md)), any age, and any drive and traits or write your own.*
+<!-- 
+Consider adding flaws and bonds as well, or some other combination of things that can help drive roleplay.
+-->
+
+*Instead of rolling, you may start with any name, any background or a custom background (including a name, a skill, and equipment worth 40C with associated proficiency), 9 in each attribute (optionally lowering one or more one one or more points to raise others the same number of points), corresponding HD and ED, additional equipment worth 20C (see [Equipment](/lists-and-tables/equipment.md)), any age, and any drive and traits or write your own.*
