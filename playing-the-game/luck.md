@@ -6,5 +6,5 @@ A luck die may be rolled...
 
 - When you stop to rest in a dangerous location
 - If you make a loud noise in a dungeon
-- At the start of each exploration and travel round
+- At the start of each turn and watch
 - To see if a trap is triggered

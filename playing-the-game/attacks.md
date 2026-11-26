@@ -1,5 +1,3 @@
 ### Attacks
 
-To **attack**, roll your weapon's damage die and subtract your opponents armor. Deal what's left as harm—first reducing HP, then dealing critical harm to STR.
-
-When more than one person attacks a single target or when attacking with multiple weapons, roll all dice and use the highest single die result. Then add one harm for each attacker beyond the first.
+**Attacks** are contests using damage dice (granted by a weapon or other means) to harm enemies, with a difficulty equal to the enemy’s armor, contested by the enemies health die. If the attacker wins the contest, the defender's health die is impaired.
