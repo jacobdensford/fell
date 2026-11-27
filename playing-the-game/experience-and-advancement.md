@@ -2,11 +2,11 @@
 
 Gain 1 **experience point** (XP) at the end of a session for each of the following:
 
-- Following your drive.
-- TKTK
-- TKTK
-- TKTK
-- TKTK
+- Following your drive
+- Plundering a large horde
+- Overcoming a significant foe
+- Accomplishing the party's goal
+- Completing other tasks set by the referee and group
 
 Spend XP on the following:
 
