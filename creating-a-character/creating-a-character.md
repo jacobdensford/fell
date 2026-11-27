@@ -25,8 +25,4 @@ Roll **2d20+10** for your **age** (plus years added from your background).
 
 Roll for your **drive** and your **traits** (see [Drives](/lists-and-tables/drives.md) and [Traits](/lists-and-tables/traits/)).
 
-<!-- 
-Consider adding flaws and bonds as well, or some other combination of things that can help drive roleplay.
--->
-
 *Instead of rolling, you may start with any name, any background or a custom background (including a name, a skill, and equipment worth 40C), d6 in each attribute (optionally lowering one or more a number of steps to raise others the same number of steps), corresponding HD and ED, additional equipment worth 20C (see [Equipment](/lists-and-tables/equipment.md)), any age, and any drive and traits or write your own.*
