@@ -6,4 +6,4 @@ An encounter **round** lasts long enough for everyone to perform a quick task, s
 
 An exploration **turn** lasts long enough for everyone to perform a complex task or investigate an area—about ten minutes.
 
-A traveling **watch** lasts long enough to traverse six miles of easy terrain at a steady pace or explore a six-mile hex—about four hours.
+A traveling **watch** lasts long enough to traverse or explore an easy hex at a steady pace—about four hours.

@@ -19,13 +19,20 @@ Roll d6 for each **attribute** in order to assign dice:
 
 Your **health die** (HD) starts equal to whichever is higher of your STR or DEX and your **effort die** (ED) the higher of your INT or WIL.
 
+If both your INT and WIL are d8, gain a d4 **magic die** (MD) and roll it to determine the source of your power:
+
+- **1**: TKTK
+- **2**: TKTK
+- **3**: TKTK
+- **4**: TKTK
+
 Gain a **class** (see [Classes](/classes/)) based on your two highest attributes:
 
-- **Hunter**: STR and DEX
-- **TKTK**: STR and INT
-- **TKTK**: STR and WIL
-- **TKTK**: DEX and INT
-- **TKTK**: DEX and WIL
+- **Slayer**: STR and DEX
+- **Engineer**: STR and INT
+- **Hunter**: STR and WIL
+- **Burglar**: DEX and INT
+- **Scoundrel**: DEX and WIL
 - **Weaver**: INT and WIL
 
 In addition to the equipment from your background and class, you start with a **pack** containing **one days' rations**, **three hours of light** (3 torches, a lamp with some oil, a headlight, etc), and **3d6C** (coin, credit, crypt, etc).

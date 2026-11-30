@@ -55,11 +55,11 @@ Your **health die** (HD) starts equal to whichever is higher of your STR or DEX 
 
 Gain a **class** (see [Classes](/classes/)) based on your two highest attributes:
 
-- **Hunter**: STR and DEX
-- **TKTK**: STR and INT
-- **TKTK**: STR and WIL
-- **TKTK**: DEX and INT
-- **TKTK**: DEX and WIL
+- **Slayer**: STR and DEX
+- **Engineer**: STR and INT
+- **Hunter**: STR and WIL
+- **Burglar**: DEX and INT
+- **Scoundrel**: DEX and WIL
 - **Weaver**: INT and WIL
 
 In addition to the equipment from your background and class, you start with a **pack** containing **one days' rations**, **three hours of light** (3 torches, a lamp with some oil, a headlight, etc), and **3d6C** (coin, credit, crypt, etc).
@@ -220,7 +220,7 @@ An encounter **round** lasts long enough for everyone to perform a quick task, s
 
 An exploration **turn** lasts long enough for everyone to perform a task or investigate an area—about ten minutes.
 
-A traveling **watch** lasts long enough to traverse six miles of easy terrain at a steady pace or explore a six-mile hex—about four hours.
+A traveling **watch** lasts long enough to traverse or explore an easy hex at a steady pace—about four hours.
 
 ### Range
 
@@ -239,7 +239,9 @@ Gain 1 **experience point** (XP) at the end of a session for each of the followi
 - Plundering a large horde
 - Overcoming a significant foe
 - Accomplishing the party's goal
-- Completing other tasks set by the referee and group
+- Fulfilling your class's special experience trigger
+
+*Depending on the goals of the campaign, the referee and players may work together to adjust the above list.*
 
 Spend XP on the following:
 

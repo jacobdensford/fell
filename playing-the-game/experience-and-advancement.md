@@ -6,7 +6,7 @@ Gain 1 **experience point** (XP) at the end of a session for each of the followi
 - Plundering a large horde
 - Overcoming a significant foe
 - Accomplishing the party's goal
-- Your class's special experience trigger
+- Fulfilling your class's special experience trigger
 
 *Depending on the goals of the campaign, the referee and players may work together to adjust the above list.*
 
